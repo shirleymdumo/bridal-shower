@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="You're warmly invited to Shirley's Bridal Shower – a beautiful Pastel Soft Girl Garden Party on 6 February 2027. Venue TBC." />
+  <title>Shirley's Bridal Shower</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" >
+ 
+</head>
+<body>
+
+  <!-- ============================================================
+       FLOATING DECORATIONS (butterflies & hearts – JS-generated)
+       ============================================================ -->
+  <div id="floating-container" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       NAVIGATION BAR
+       ============================================================ -->
+  <header id="navbar" role="banner">
+    <nav class="nav-container" aria-label="Main navigation">
+      <a href="#hero" class="nav-logo" aria-label="Shirley's Bridal Shower – Home">
+        <span class="logo-script">Shirley's</span>
+        <span class="logo-serif">Bridal Shower</span>
+      </a>
+
+      <!-- Desktop nav links -->
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#hero"        class="nav-link active" data-section="hero">Home</a></li>
+        <li><a href="#about"       class="nav-link"        data-section="about">Our Celebration</a></li>
+        <li><a href="#details"     class="nav-link"        data-section="details">Event Details</a></li>
+        <li><a href="#dresscode"   class="nav-link"        data-section="dresscode">Dress Code</a></li>
+        <li><a href="#rsvp"        class="nav-link"        data-section="rsvp">RSVP</a></li>
+      </ul>
+
+      <!-- Hamburger button (mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+        <span class="ham-bar"></span>
+        <span class="ham-bar"></span>
+        <span class="ham-bar"></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ============================================================
+       SECTION A – HERO / LANDING
+       ============================================================ -->
+  <section id="hero" class="hero-section" aria-label="Hero">
+
+    <!-- SVG floral background blobs -->
+    <div class="hero-bg" aria-hidden="true">
+      <svg class="hero-floral hero-floral--tl" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg"><circle cx="200" cy="200" r="200" fill="url(#g1)"/><defs><radialGradient id="g1" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#f9d0e0"/><stop offset="100%" stop-color="#f3b8d0" stop-opacity="0"/></radialGradient></defs></svg>
+      <svg class="hero-floral hero-floral--br" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg"><circle cx="250" cy="250" r="250" fill="url(#g2)"/><defs><radialGradient id="g2" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#d4b8e0"/><stop offset="100%" stop-color="#c9a8d9" stop-opacity="0"/></radialGradient></defs></svg>
+    </div>
+
+    <!-- Inline SVG roses (decorative) -->
+    <div class="hero-roses" aria-hidden="true">
+      <!-- Top-left rose cluster -->
+      <svg class="deco-rose rose-tl" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <g opacity="0.85">
+          <ellipse cx="60" cy="60" rx="28" ry="22" fill="#f4a7c0" transform="rotate(-30 60 60)"/>
+          <ellipse cx="60" cy="60" rx="28" ry="22" fill="#f7bdd0" transform="rotate(10 60 60)"/>
+          <ellipse cx="60" cy="60" rx="28" ry="22" fill="#f9cedd" transform="rotate(50 60 60)"/>
+          <ellipse cx="60" cy="60" rx="18" ry="14" fill="#fce4ec" transform="rotate(80 60 60)"/>
+          <circle cx="60" cy="60" r="10" fill="#fff0f5"/>
+          <line x1="60" y1="90" x2="60" y2="115" stroke="#8fbc8f" stroke-width="2"/>
+          <ellipse cx="50" cy="105" rx="10" ry="5" fill="#8fbc8f" transform="rotate(-20 50 105)"/>
+        </g>
+      </svg>
+      <!-- Bottom-right rose cluster -->
+      <svg class="deco-rose rose-br" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <g opacity="0.8">
+          <ellipse cx="60" cy="60" rx="28" ry="22" fill="#c9a0dc" transform="rotate(-30 60 60)"/>
+          <ellipse cx="60" cy="60" rx="28" ry="22" fill="#d8b4e8" transform="rotate(10 60 60)"/>
+          <ellipse cx="60" cy="60" rx="28" ry="22" fill="#e6caee" transform="rotate(50 60 60)"/>
+          <ellipse cx="60" cy="60" rx="18" ry="14" fill="#f2e0f7" transform="rotate(80 60 60)"/>
+          <circle cx="60" cy="60" r="10" fill="#faf0ff"/>
+          <line x1="60" y1="90" x2="60" y2="115" stroke="#8fbc8f" stroke-width="2"/>
+          <ellipse cx="70" cy="105" rx="10" ry="5" fill="#8fbc8f" transform="rotate(20 70 105)"/>
+        </g>
+      </svg>
+      <!-- Top-right small rose -->
+      <svg class="deco-rose rose-tr" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+        <g opacity="0.75">
+          <ellipse cx="40" cy="40" rx="20" ry="15" fill="#f9d0e0" transform="rotate(-30 40 40)"/>
+          <ellipse cx="40" cy="40" rx="20" ry="15" fill="#fbe0ea" transform="rotate(30 40 40)"/>
+          <circle cx="40" cy="40" r="8" fill="#fff5f8"/>
+        </g>
+      </svg>
+    </div>
+
+    <!-- Hero content -->
+    <div class="hero-content reveal">
+      <p class="hero-eyebrow">♡ You're Warmly Invited ♡</p>
+      <h1 class="hero-title">Shirley's Bridal Shower</h1>
+      <div class="gold-divider" aria-hidden="true">
+        <span class="divider-line"></span>
+        <span class="divider-icon">✿</span>
+        <span class="divider-line"></span>
+      </div>
+      <p class="hero-subtitle">
+        Let's celebrate the bride-to-be as she steps into<br class="br-desktop" /> this beautiful new chapter of her life!
+      </p>
+
+      <!-- Bride photo placeholder -->
+      <div class="bride-photo-wrapper" aria-label="Photograph of Shirley">
+        <div class="bride-photo-frame">
+          <img
+            src="assets/images/shirley.jpg"
+            alt="Shirley – our beautiful bride-to-be"
+            class="bride-photo"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <!-- Fallback placeholder shown when image is absent -->
+          <div class="bride-placeholder" role="img" aria-label="Photo of Shirley – add shirley.jpg to assets/images">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="100" cy="80" r="45" fill="#f9d0e0"/>
+              <ellipse cx="100" cy="175" rx="65" ry="45" fill="#f4b8cc"/>
+              <text x="100" y="225" text-anchor="middle" font-family="'Cormorant Garamond', serif" font-size="13" fill="#b07090">Add shirley.jpg</text>
+            </svg>
+            <p>Shirley</p>
+          </div>
+          <!-- Decorative ring -->
+          <div class="bride-ring" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="hero-buttons">
+        <a href="#about"   class="btn btn-primary">Explore Invitation</a>
+        <a href="#details" class="btn btn-secondary">View Event Details</a>
+      </div>
+    </div>
+
+    <!-- Scroll-down indicator -->
+    <div class="scroll-indicator" aria-label="Scroll down">
+      <span class="scroll-dot"></span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION B – COUNTDOWN
+       ============================================================ -->
+  <section id="countdown" class="countdown-section" aria-label="Event countdown">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Mark Your Calendar</p>
+        <h2 class="section-title">The Big Day Is Coming!</h2>
+        <div class="gold-divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <span class="divider-icon">🌸</span>
+          <span class="divider-line"></span>
+        </div>
+        <p class="section-subtitle">The countdown to Shirley's Bridal Shower has begun…</p>
+      </div>
+
+      <!-- Countdown cards -->
+      <div class="countdown-grid" id="countdown-display" aria-live="polite" aria-label="Countdown timer">
+        <div class="countdown-card" id="cd-days">
+          <span class="cd-number" id="cd-days-num">00</span>
+          <span class="cd-label">Days</span>
+        </div>
+        <div class="countdown-sep" aria-hidden="true">:</div>
+        <div class="countdown-card" id="cd-hours">
+          <span class="cd-number" id="cd-hours-num">00</span>
+          <span class="cd-label">Hours</span>
+        </div>
+        <div class="countdown-sep" aria-hidden="true">:</div>
+        <div class="countdown-card" id="cd-minutes">
+          <span class="cd-number" id="cd-minutes-num">00</span>
+          <span class="cd-label">Minutes</span>
+        </div>
+        <div class="countdown-sep" aria-hidden="true">:</div>
+        <div class="countdown-card" id="cd-seconds">
+          <span class="cd-number" id="cd-seconds-num">00</span>
+          <span class="cd-label">Seconds</span>
+        </div>
+      </div>
+
+      <!-- Shown when event date has arrived -->
+      <div class="countdown-celebrate" id="countdown-celebrate" hidden aria-live="assertive">
+        <p class="celebrate-text">🎉 Today is the day! Happy Bridal Shower, Shirley! 🎉</p>
+        <p class="celebrate-sub">The celebration has arrived – let's shower her with love!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION C – ABOUT THE CELEBRATION
+       ============================================================ -->
+  <section id="about" class="about-section" aria-label="About the celebration">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">About the Celebration</p>
+        <h2 class="section-title">A Special Day for Shirley</h2>
+        <div class="gold-divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <span class="divider-icon">🦋</span>
+          <span class="divider-line"></span>
+        </div>
+      </div>
+
+      <div class="about-layout">
+        <!-- Text content -->
+            <div class="about-image-deco" aria-hidden="true">🌸</div>
+          </div>
+        </div>
+
+        <!-- Text content -->
+        <div class="about-text-col reveal">
+          <div class="about-quote" aria-hidden="true">"</div>
+          <p class="about-desc">
+            Join us as we celebrate Shirley and shower her with love, laughter and beautiful memories.
+            This special occasion is dedicated to celebrating the bride-to-be as she prepares for a wonderful new chapter in her life.
+          </p>
+          <div class="about-features">
+            <div class="about-feature">
+              <span class="feature-icon">🌸</span>
+              <span>Garden Party Vibes</span>
+            </div>
+            <div class="about-feature">
+              <span class="feature-icon">🥂</span>
+              <span>Celebrating Love</span>
+            </div>
+            <div class="about-feature">
+              <span class="feature-icon">💕</span>
+              <span>Beautiful Memories</span>
+            </div>
+            <div class="about-feature">
+              <span class="feature-icon">🎀</span>
+              <span>Shower of Gifts</span>
+            </div>
+          </div>
+          <a href="#rsvp" class="btn btn-primary">RSVP Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION D – EVENT DETAILS
+       ============================================================ -->
+  <section id="details" class="details-section" aria-label="Event details">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Everything You Need to Know</p>
+        <h2 class="section-title">Event Details</h2>
+        <div class="gold-divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <span class="divider-icon">✿</span>
+          <span class="divider-line"></span>
+        </div>
+      </div>
+
+      <div class="details-grid">
+        <!-- Date card -->
+        <div class="detail-card reveal">
+          <div class="detail-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="6" y="10" width="36" height="32" rx="4" fill="#fce4ec" stroke="#d4a0b8" stroke-width="1.5"/>
+              <rect x="6" y="10" width="36" height="10" rx="4" fill="#f4b8cc"/>
+              <rect x="6" y="16" width="36" height="4" fill="#f4b8cc"/>
+              <line x1="16" y1="6" x2="16" y2="14" stroke="#c0708a" stroke-width="2" stroke-linecap="round"/>
+              <line x1="32" y1="6" x2="32" y2="14" stroke="#c0708a" stroke-width="2" stroke-linecap="round"/>
+              <text x="24" y="36" text-anchor="middle" font-family="'Cormorant Garamond', serif" font-size="11" fill="#c0708a">6 FEB</text>
+            </svg>
+          </div>
+          <h3 class="detail-label">Date</h3>
+          <p class="detail-value">6 February 2027</p>
+        </div>
+
+        <!-- Venue card -->
+        <div class="detail-card reveal">
+          <div class="detail-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="21" r="12" fill="#fce4ec" stroke="#d4a0b8" stroke-width="1.5"/>
+              <circle cx="24" cy="21" r="5" fill="#f4b8cc"/>
+              <line x1="24" y1="33" x2="24" y2="44" stroke="#d4a0b8" stroke-width="2" stroke-linecap="round"/>
+              <line x1="16" y1="44" x2="32" y2="44" stroke="#d4a0b8" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="detail-label">Venue</h3>
+          <p class="detail-value">TBC</p>
+        </div>
+
+        <!-- Theme card -->
+        <div class="detail-card reveal">
+          <div class="detail-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="8" fill="#fce4ec" stroke="#d4a0b8" stroke-width="1.5"/>
+              <circle cx="24" cy="10" r="4" fill="#f4b8cc"/>
+              <circle cx="24" cy="38" r="4" fill="#c9a0dc"/>
+              <circle cx="10" cy="24" r="4" fill="#f9d0a0"/>
+              <circle cx="38" cy="24" r="4" fill="#b8d8f0"/>
+              <circle cx="14" cy="14" r="3" fill="#f7bdd0"/>
+              <circle cx="34" cy="34" r="3" fill="#d8b4e8"/>
+            </svg>
+          </div>
+          <h3 class="detail-label">Theme</h3>
+          <p class="detail-value">Pastel / Soft Girl Garden Party</p>
+        </div>
+      </div>
+
+      <!-- Map CTA hidden until venue is confirmed -->
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION E – DRESS CODE
+       ============================================================ -->
+  <section id="dresscode" class="dresscode-section" aria-label="Dress code">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Dress to Impress</p>
+        <h2 class="section-title">Come Dressed in Your Favourite Pastels</h2>
+        <div class="gold-divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <span class="divider-icon">🌷</span>
+          <span class="divider-line"></span>
+        </div>
+        <p class="section-subtitle">
+          Come dressed in your favourite pastel / soft garden attire and join us for a day of love, laughter and celebration!
+        </p>
+      </div>
+
+      <!-- Theme image -->
+      <div class="theme-image-wrapper reveal">
+        <img src="theme.png" alt="Pastel Soft Girl Garden Party theme" class="theme-img" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION F – GIFTS ANNOUNCEMENT
+       ============================================================ -->
+  <section id="gifts" class="gifts-section" aria-label="Gift announcement">
+    <div class="container">
+      <div class="gifts-card reveal">
+        <!-- Ribbon decorations -->
+        <div class="ribbon ribbon-tl" aria-hidden="true">🎀</div>
+        <div class="ribbon ribbon-tr" aria-hidden="true">🎀</div>
+
+        <p class="gifts-eyebrow">📢 A Little Reminder</p>
+        <h2 class="gifts-heading">Gifts Are Compulsory</h2>
+
+        <!-- Illustrated gift box (inline SVG) -->
+        <div class="gift-box-wrap" aria-hidden="true">
+          <svg class="gift-svg" viewBox="0 0 160 180" xmlns="http://www.w3.org/2000/svg">
+            <!-- Box body -->
+            <rect x="20" y="80" width="120" height="90" rx="6" fill="#fce4ec" stroke="#d4a0b8" stroke-width="2"/>
+            <!-- Lid -->
+            <rect x="12" y="62" width="136" height="22" rx="5" fill="#f4b8cc" stroke="#c090a8" stroke-width="2"/>
+            <!-- Ribbon vertical -->
+            <rect x="72" y="62" width="16" height="108" rx="4" fill="#c9a0dc"/>
+            <!-- Ribbon horizontal -->
+            <rect x="12" y="68" width="136" height="10" rx="4" fill="#c9a0dc"/>
+            <!-- Bow left loop -->
+            <ellipse cx="62" cy="58" rx="22" ry="14" fill="#d8b4e8" transform="rotate(-25 62 58)"/>
+            <!-- Bow right loop -->
+            <ellipse cx="98" cy="58" rx="22" ry="14" fill="#d8b4e8" transform="rotate(25 98 58)"/>
+            <!-- Bow centre -->
+            <circle cx="80" cy="62" r="10" fill="#c9a0dc"/>
+            <!-- Star sparkles -->
+            <text x="30" y="45" font-size="14" fill="#d4af50">✦</text>
+            <text x="118" y="50" font-size="10" fill="#d4af50">✦</text>
+            <text x="80" y="175" font-size="12" fill="#f4b8cc">✦</text>
+          </svg>
+        </div>
+
+        <p class="gifts-note">
+          Please remember to bring a gift for our beautiful bride-to-be.<br/>
+          Your thoughtful gesture will make her day even more magical! 🎁
+        </p>
+
+        <div class="gifts-tags" aria-label="Gift ideas">
+          <span class="gift-tag">💍 Jewellery</span>
+          <span class="gift-tag">🛁 Home Essentials</span>
+          <span class="gift-tag">🌸 Pampering Sets</span>
+          <span class="gift-tag">📖 Memory Books</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION H – RSVP
+       ============================================================ -->
+  <section id="rsvp" class="rsvp-section" aria-label="RSVP">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Will You Join Us?</p>
+        <h2 class="section-title">Confirm Your Attendance</h2>
+        <div class="gold-divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <span class="divider-icon">💌</span>
+          <span class="divider-line"></span>
+        </div>
+        <p class="section-subtitle">Please RSVP so we can prepare a perfect celebration for everyone.</p>
+      </div>
+
+      <div class="rsvp-card reveal">
+        <form id="rsvp-form" class="rsvp-form" novalidate aria-label="RSVP form">
+          <!-- Full Name -->
+          <div class="form-group">
+            <label for="rsvp-name" class="form-label">Full Name <span class="required" aria-label="required">*</span></label>
+            <input
+              type="text"
+              id="rsvp-name"
+              name="fullName"
+              class="form-input"
+              placeholder="Your full name"
+              autocomplete="name"
+              required
+              aria-required="true"
+              aria-describedby="name-error"
+            />
+            <span class="form-error" id="name-error" role="alert" aria-live="polite"></span>
+          </div>
+
+          <!-- Contact Number -->
+          <div class="form-group">
+            <label for="rsvp-phone" class="form-label">Contact Number <span class="required" aria-label="required">*</span></label>
+            <input
+              type="tel"
+              id="rsvp-phone"
+              name="contactNumber"
+              class="form-input"
+              placeholder="Your contact number"
+              autocomplete="tel"
+              required
+              aria-required="true"
+              aria-describedby="phone-error"
+            />
+            <span class="form-error" id="phone-error" role="alert" aria-live="polite"></span>
+          </div>
+
+          <!-- Number of Guests -->
+          <div class="form-group">
+            <label for="rsvp-guests" class="form-label">Number of Guests <span class="required" aria-label="required">*</span></label>
+            <input
+              type="number"
+              id="rsvp-guests"
+              name="numberOfGuests"
+              class="form-input"
+              placeholder="e.g. 2"
+              min="1"
+              max="20"
+              required
+              aria-required="true"
+              aria-describedby="guests-error"
+            />
+            <span class="form-error" id="guests-error" role="alert" aria-live="polite"></span>
+          </div>
+
+          <!-- Attendance confirmation -->
+          <div class="form-group form-group--radio" role="group" aria-labelledby="attendance-label">
+            <span class="form-label" id="attendance-label">Attendance <span class="required" aria-label="required">*</span></span>
+            <div class="radio-options">
+              <label class="radio-label">
+                <input type="radio" name="attendance" value="attending" required aria-required="true" />
+                <span class="radio-custom" aria-hidden="true"></span>
+                💐 Yes, I'll be there!
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="attendance" value="not-attending" />
+                <span class="radio-custom" aria-hidden="true"></span>
+                😔 Sorry, I can't make it
+              </label>
+            </div>
+            <span class="form-error" id="attendance-error" role="alert" aria-live="polite"></span>
+          </div>
+
+          <!-- Submit button -->
+          <button type="submit" class="btn btn-primary btn-full" id="rsvp-submit">
+            Confirm Attendance 💌
+          </button>
+        </form>
+
+        <!-- Success message (hidden by default) -->
+        <div class="rsvp-success" id="rsvp-success" hidden role="status" aria-live="polite">
+          <div class="success-icon" aria-hidden="true">🌸</div>
+          <h3 class="success-title">Thank you so much!</h3>
+          <p class="success-msg" id="success-msg"></p>
+          <button class="btn btn-secondary" id="rsvp-another" aria-label="Submit another RSVP">Submit Another RSVP</button>
+        </div>
+
+        <!-- Error banner (hidden by default) -->
+        <div class="rsvp-banner" id="rsvp-banner" hidden role="alert" aria-live="assertive"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION I – FOOTER
+       ============================================================ -->
+  <footer id="footer" class="footer-section" aria-label="Footer">
+
+    <!-- Decorative top border -->
+    <div class="footer-top-deco" aria-hidden="true">
+      <svg viewBox="0 0 1200 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0 60 C150 0, 350 60, 600 20 C850 -20, 1050 60, 1200 20 L1200 60 Z" fill="#fff0f5"/>
+      </svg>
+    </div>
+
+    <div class="footer-content">
+      <!-- Closing message -->
+      <div class="footer-message">
+        <div class="footer-roses" aria-hidden="true">🌹🌸🌹</div>
+        <h2 class="footer-main-title">Let's Shower Shirley with Love!</h2>
+        <div class="gold-divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <span class="divider-icon">💕</span>
+          <span class="divider-line"></span>
+        </div>
+        <p class="footer-closing">
+          We can't wait to celebrate this beautiful occasion with you.<br/>
+          Your presence will make the day even more special!
+        </p>
+        <div class="footer-butterflies" aria-hidden="true">🦋 &nbsp; 🦋</div>
+      </div>
+
+      <!-- Event summary -->
+      <div class="footer-event-info">
+        <p class="footer-event-name">Shirley's Bridal Shower</p>
+        <p class="footer-event-date">6 February 2027</p>
+        <p class="footer-heart" aria-hidden="true">♡</p>
+      </div>
+
+      <!-- Copyright -->
+      <div class="footer-copy">
+        <p>&copy; <span id="copy-year"></span> Shirley's Bridal Shower. Made with love for a very special bride-to-be.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back-to-top button -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top" title="Back to top" hidden>
+    ↑
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
