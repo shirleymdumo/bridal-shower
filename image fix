@@ -113,7 +113,7 @@
       <div class="bride-photo-wrapper" aria-label="Photograph of Shirley">
         <div class="bride-photo-frame">
           <img
-            src="assets/images/shirley.jpg"
+            src="shirley.jpg"
             alt="Shirley – our beautiful bride-to-be"
             class="bride-photo"
             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
